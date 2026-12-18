@@ -77,14 +77,14 @@ input:focus-visible{border-color:#8FCBE0!important;box-shadow:0 0 0 3px rgba(143
 .bm-btn-ghost{padding:17px 26px;border:1px solid rgba(246,248,251,.42);background:rgba(12,18,42,.18);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#F6F8FB!important;border-radius:999px;font-size:15px;font-weight:600;transition:border-color .2s,background .2s}
 .bm-btn-ghost:hover{border-color:#F6F8FB;background:rgba(12,18,42,.32)}
 .bm-hero-cred{font-size:12px;letter-spacing:.08em;color:rgba(246,248,251,.72);padding-top:18px;border-top:1px solid rgba(246,248,251,.2);max-width:360px}
-/* Computador/notebook: foto do atendimento ocupa a metade direita, texto à esquerda */
+/* Computador/notebook: foto do atendimento INTEIRA à direita (sem cortes), texto à esquerda */
 @media (min-width:1000px),(min-width:700px) and (orientation:landscape){
-  .bm-hero-full{align-items:center;min-height:max(640px,100vh);min-height:max(640px,100svh)}
-  .bm-hero-img{left:auto;right:0;width:44%;object-position:50% 0;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
-  .bm-hero-shade{background:linear-gradient(180deg,rgba(12,18,42,.55) 0%,rgba(12,18,42,0) 20%)}
-  .bm-hero-inner{max-width:none;padding:112px 28px 56px clamp(28px,6vw,140px)}
-  .bm-hero-text{max-width:min(560px,calc(50vw - clamp(28px,6vw,140px)))}
-  .bm-hero-h1{font-size:clamp(42px,4.4vw,68px)}
+  .bm-hero-full{align-items:center;min-height:max(580px,100vh);min-height:max(580px,100svh)}
+  .bm-hero-img{top:92px;bottom:24px;left:auto;right:clamp(24px,5vw,120px);margin:auto 0;width:min(40vw,calc((max(580px,100vh) - 116px) * .749));height:auto;aspect-ratio:1198/1600;object-fit:contain;border-radius:24px;box-shadow:0 30px 70px -30px rgba(0,0,0,.6)}
+  .bm-hero-shade{display:none}
+  .bm-hero-inner{max-width:none;padding:100px 28px 28px clamp(28px,6vw,140px)}
+  .bm-hero-text{gap:18px;max-width:min(560px,calc(52vw - clamp(28px,6vw,140px)))}
+  .bm-hero-h1{font-size:clamp(38px,4.4vw,68px)}
   .bm-hero-ctas{gap:10px}
   .bm-hero-ctas .bm-btn{padding:16px 22px;font-size:14px}
 }
